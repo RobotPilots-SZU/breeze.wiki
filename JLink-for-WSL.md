@@ -25,6 +25,7 @@ Reference: [WSL - SEGGER Knowledge Base](https://kb.segger.com/WSL)
 	[SEGGER - The Embedded Experts - Downloads - J-Link / J-Trace](https://www.segger.com/downloads/jlink/)
 
 ![image.png](https://raw.githubusercontent.com/IsaacZH/FigureBed/master/20250831205846.png)
+
 2. Windows点击安装包安装即可。
 3. 将下载好的安装包复制到WSL中，并使用apt安装。
 ```shell
@@ -40,9 +41,11 @@ sudo apt install ./JLink_Linux_V858_x86_64.deb
 4. Windows中打开`J-Link Remote Server`，选择`Use LAN`。
 
 ![image.png](https://raw.githubusercontent.com/IsaacZH/FigureBed/master/20250831210252.png)
+
 5. 在CMD中输入`ipconfig`获取WSL对应的IP地址。
 
 ![image.png](https://raw.githubusercontent.com/IsaacZH/FigureBed/master/20250831210700.png)
+
 6. 回到WSL中，将目标设备和IP改成自己所对应的。
 
 ```shell
@@ -51,6 +54,7 @@ JLinkExe -device STM32F407IG -ip 172.20.144.1 -if SWD -speed 4000 -autoconnect 1
 Remote Server和WSL中显示连接成功。
 
 ![image.png](https://raw.githubusercontent.com/IsaacZH/FigureBed/master/20250831211037.png)
+
 #### 2.2.2 代码烧录
 1. 配置 jlink 脚本文件: `flash.jlink` 
 ```jlink
@@ -126,6 +130,7 @@ JLinkExe -device STM32F407IG -if SWD -speed 4000 -ip 172.20.144.1 -autoconnect 1
 2. 打开ozone，创建新工程，并选择对应编译好的elf文件。
 
 ![image.png](https://raw.githubusercontent.com/IsaacZH/FigureBed/master/20250901092834.png)
+
 3. ozone 会报错找不到文件，因为elf中的路径是在WSL中的相对路径，需要在console中输入指令把路径映射过去，这里映射的相对路径根据自己实际情况修改。
 ```
 Project.AddPathSubstitute("/home/isaac/", "//wsl.localhost/Ubuntu-24.04/home/isaac/");
