@@ -139,3 +139,9 @@ Project.AddPathSubstitute("/home/isaac/", "//wsl.localhost/Ubuntu-24.04/home/is
 ![image.png](https://raw.githubusercontent.com/IsaacZH/FigureBed/master/20250901095046.png)
 
 输入完成后ozone就可以正常找到源文件😋
+可以在project中添加这句话命令，就可以不用每次都输入了
+
+<img width="314" height="328" alt="image" src="https://github.com/user-attachments/assets/7a4e98c7-f86a-4d2c-bcda-8a16e1da3204" />
+
+<img width="723" height="244" alt="image" src="https://github.com/user-attachments/assets/5a064639-35ec-4736-96a8-1a28e01f4c94" />
+
